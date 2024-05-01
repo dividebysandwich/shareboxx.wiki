@@ -4,11 +4,13 @@ The driver's source repo is located at https://github.com/morrownr/88x2bu-202107
 
 The following commands should get the driver installed on your Raspberry Pi:
 
+```
 sudo apt update && sudo apt upgrade
 sudo apt install -y raspberrypi-kernel-headers build-essential bc dkms git
 git clone https://github.com/morrownr/88x2bu-20210702.git
 cd 88x2bu-20210702
 ./install-driver.sh
+```
 
 After rebooting, the Shareboxx access point should start working.
 
