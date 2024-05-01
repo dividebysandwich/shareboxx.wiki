@@ -9,7 +9,7 @@ sudo apt update && sudo apt upgrade
 sudo apt install -y raspberrypi-kernel-headers build-essential bc dkms git
 git clone https://github.com/morrownr/88x2bu-20210702.git
 cd 88x2bu-20210702
-./install-driver.sh
+sudo ./install-driver.sh
 ```
 
 After rebooting, the Shareboxx access point should start working.
