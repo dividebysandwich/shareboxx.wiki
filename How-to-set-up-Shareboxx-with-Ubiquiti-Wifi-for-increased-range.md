@@ -17,7 +17,7 @@ Next, we'll set up a new wireless network:
 
 ![image](https://github.com/dividebysandwich/shareboxx/assets/23048489/4e56dd06-6239-40de-920d-30b65b0d22e2)
 
-Settings of note: Client device isolation should be enabled. You may want to use a password protected wifi until you are finished setting everything up.
+Settings of note: Make sure the IP network is restricted to the VLAN we just created. Client device isolation should be enabled. You may want to use a password protected wifi until you are finished setting everything up.
 
 If you have multiple Ubiquiti access points, you may want to select which AP the Shareboxx WiFi will be available if you have APs directed towards your neighbors, otherwise it will be broadcast from all APs.
 
